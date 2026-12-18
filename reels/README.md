@@ -1,6 +1,6 @@
-# 13 Reels: Transkript, Screenshots und Regeln für bessere Websites
+# 16 Reels: Transkript, Screenshots und Regeln für bessere Websites
 
-Stand: 18.12.2026. Alle 13 Videos wurden heruntergeladen. Die Sprache wurde mit Whisper in Text umgewandelt, die Bilder als Screenshots herausgezogen.
+Stand: 18.12.2026. Alle 16 Videos wurden heruntergeladen. Die Sprache wurde mit Whisper in Text umgewandelt, die Bilder als Screenshots herausgezogen.
 **Diese Regeln sind Werkzeuge, keine Pflicht.** Nicht jede Seite braucht alles davon. Man nimmt, was zum Projekt passt.
 
 Inhalt: [Teil A: Regeln](#teil-a-die-regeln) · [Teil B: Transkripte mit Screenshots](#teil-b-transkripte-mit-screenshots)
@@ -101,6 +101,10 @@ Vorbilder aus der Bildunterschrift: offbrand.studio, Lando Norris, Shopify Editi
 ### 10. Kaputt-Test vor dem Veröffentlichen *(Reel 7)*
 1. Zurück während des Bezahlens · 2. Emoji im Benutzernamen · 3. 5.000-Wörter-Text einfügen · 4. Flugmodus mitten im Upload · 5. Handy drehen · 6. Riesige Schrift · 7. Dunkelmodus · 8. Zweimal schnell auf „Registrieren“ · 9. E-Mail leer · 10. Passwort ist nur ein Leerzeichen · 11. Falt-Handy · 12. Alle Berechtigungen ablehnen · 13. Mit Apple anmelden und E-Mail verstecken · 14. Onboarding halb abbrechen · 15. Zeitzone ändern · 16. Arabisch (rechts nach links) · 17. Langsame Verbindung · 18. Konto löschen und neu anmelden · 19. Auf zwei Handys einloggen
 
+### 11. Footer und Bewegungsprinzipien *(Reel 14, 16)*
+- 7 Footer-Typen (Glas, Foto-Reveal, gestreckte Buchstaben, Parallaxe, Logo-Blur, Treppe, Hover-Bilder): jetzt in `supadupawebsite` Abschnitt 11.
+- 19 UX-/Animations-Prinzipien: jetzt in `supadupadesigns` SDD v5.
+
 ---
 
 ## Teil B: Transkripte mit Screenshots
@@ -180,6 +184,26 @@ Vorbilder aus der Bildunterschrift: offbrand.studio, Lando Norris, Shopify Editi
 [Reel](https://www.instagram.com/reel/DhA1ZBaISgp/) · 48 s
 ![](DhA1ZBaISgp.jpg)
 > Toggle squash: The knob stretches as it slides, then lands round. Hold to confirm: If you let go early, it drains back. This way you have safer deletes. Magnetic button: It leans towards your cursor and then the label leans further. Tap pill glide: The front edge moves first and then the back catches up later. Skeleton handoff: The shimmer itself reveals the content with no hard swap. Button to progress: The button becomes the bar and then it turns back. Origin-aware menu: It grows from the button that you click, not from nowhere. Search expand: The icon unrolls into the field and slides aside. Velocity tilt: The bubble swings with how fast you actually drag it. Liquid heart: It fills like a glass, sloshes, then settles. Save this for your next project.
+
+### 14. @bendoescareer: 19 Prinzipien für UX und Animation
+[Reel](https://www.instagram.com/reel/Df7ehKURrLy/) · 21 s
+![](Df7ehKURrLy.jpg)
+> Exaggeration, origin awareness, staggering, squash and stretch, rubber banding, Doherty threshold, anticipation, Fitts's law, slow in slow out, Hick's law, follow-through, arcs, Von Restorff effect, timing, interruptible motion, secondary action, solid drawing, frequency of use, peak-end rule. The skill that teaches Claude all of this is in my bio.
+
+**Erklärungen aus der Bildunterschrift:** stehen vollständig übersetzt in `supadupadesigns` (SDD v5, Abschnitt 6). Kernzahlen: Antwort unter 400 ms, UI-Animationen unter 300 ms.
+**Zu sehen:** Vorher/Nachher-Vergleiche auf dem Handy (Code-Eingabe schüttelt bei Fehler, Liste blendet gestaffelt ein, Bildergalerie federt am Ende zurück, Schalter usw.).
+
+### 15. @code.xr: Admin Dashboard V40
+[Reel](https://www.instagram.com/reel/DhDPAEETuJ_/) · 6 s · nur Musik
+![](DhDPAEETuJ_.jpg)
+**Zu sehen:** Dunkles Admin-Dashboard in Aubergine/Pink mit weißer Seitenleiste, Balkendiagramm, Kennzahlen-Karten. Quellcode nur gegen Kommentar.
+
+### 16. @kopp: 7 Footer, die nicht nach KI-Slop aussehen
+[Reel](https://www.instagram.com/reel/DgtEFA2ItQ-/) · 73 s
+![](DgtEFA2ItQ-.jpg)
+> Your footer is your last chance to impress your visitors, so here are 7 websites that absolutely nailed it. Frosted glass footer: The CTA shrinks as you scroll, then the footer slides right over it with that frosted blur that just looks gorgeous. Background reveal footer: A pattern you see a lot, but it works so well. We have that photo that fades in, the text turns white, and then the footer comes up over it. Stretching letters footer: Now a really creative one. As you scroll into the footer, the letters of "Boring" stretch down, each one to a different length. Parallax footer: Super simple, but I love how the footer comes out from under the truck with that slight parallax, in the exact same green as the truck. Blurred logo footer: That blur again, because honestly it just works. We have that huge logo that sits half behind the footer, and the footer blurs the part it covers. Looks amazing. Staircase footer: Another creative one. Steps slide in from both sides as you scroll, and again at the bottom. You really don't see that on a lot of websites. Hover image footer: And for the last one something more playful. It's basically a really nice cursor interaction where each letter turns into a photo as you hover it. Love it. These are just seven out of 400 footers curated on Details. Comment "FOOTER" and I'll send you the whole collection.
+
+**Zu sehen:** First Portuguese Coffee (Glas), Zenarate (Foto-Reveal), Boring (Buchstaben), AUAR (Lkw-Grün), großes AVL-Logo (Blur), dunkelgrüne Treppe, HABITAT (Buchstaben werden Fotos).
 
 ---
 *Hinweis: Transkripte sind automatisch erstellt (Whisper) und von Hand geglättet. Markennamen und Zahlen wurden mit den Bildern im Video abgeglichen.*
